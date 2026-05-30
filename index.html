@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+<html lang="ta">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Birthday A V Ragashree! 🎂</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&family=Architects+Daughter&family=Gochi+Hand&family=Cinzel:wght@600;700&family=Cormorant+Garamond:wght@600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <style>
+        body { font-family: 'Poppins', sans-serif; overflow-x: hidden; background-color: #000; }
+        
+        /* 🎯 EXACT 'ALWAYS GIVE' HANDWRITTEN STYLE */
+        .always-give-font { font-family: 'Architects Daughter', cursive; letter-spacing: 1px; }
+        .always-give-sub { font-family: 'Gochi Hand', cursive; }
+
+        /* 👑 LUXURY SERIF STYLE FOR NAME */
+        .premium-name-font { font-family: 'Cinzel', serif; letter-spacing: 2px; }
+        .premium-subname-font { font-family: 'Cormorant Garamond', serif; letter-spacing: 1px; }
+
+        .neon-glow-pink { text-shadow: 0 0 10px rgba(244,63,94,0.8), 0 0 20px rgba(244,63,94,0.4); }
+        .neon-glow-gold { text-shadow: 0 0 10px rgba(234,179,8,0.8), 0 0 20px rgba(234,179,8,0.4); }
+        
+        /* Custom Scrollbar */
+        ::-webkit-scrollbar { width: 6px; }
+        ::-webkit-scrollbar-track { background: #1e1b4b; }
+        ::-webkit-scrollbar-thumb { background: #f43f5e; border-radius: 10px; }
+
+        /* 🔄 Infinite Scrollable Carousel Container */
+        .scroll-container {
+            display: flex;
+            overflow-x: auto;
+            scroll-snap-type: x mandatory;
+            scroll-behavior: smooth;
+            -webkit-overflow-scrolling: touch;
+        }
+        .scroll-container::-webkit-scrollbar {
+            display: none;
+        }
+        .scroll-item {
+            flex: 0 0 100%;
+            width: 100%;
+            height: 100%;
+            scroll-snap-align: start;
+        }
+
+        /* Dot Indicators Style */
+        .dot {
+            width: 8px;
+            height: 8px;
+            border-radius: 50%;
+            background-color: rgba(255, 255, 255, 0.4);
+            transition: all 0.3s ease;
+        }
+        .dot.active {
+            background-color: #f43f5e;
+            width: 20px;
+            border-radius: 4px;
+            box-shadow: 0 0 8px #f43f5e;
+        }
+
+        /* Sky Background Setup (Relative Path) */
+        .sky-bg {
+            background-image: url('sky.jpg');
+            background-size: cover;
+            background-position: center;
+        }
+    </style>
+</head>
+<body class="text-white relative min-h-screen">
+
+    <audio id="bg-music" src="bgm.mpeg" loop></audio>
+
+    <div id="stage1" class="fixed inset-0 z-50 flex flex-col items-center justify-center bg-black transition-all duration-1000 cursor-pointer" onclick="goToStage2()">
+        <div class="absolute inset-0 bg-black/40 backdrop-blur-md z-10"></div>
+        
+        <div class="relative z-20 text-center flex flex-col items-center px-4">
+            <div class="animate-bounce text-4xl text-yellow-400 mb-4 drop-shadow-md">
+                <i class="fa-solid fa-hand-pointer"></i>
+            </div>
+            <p class="text-3xl md:text-4xl always-give-font text-white tracking-wide drop-shadow-xl">
+                Tap anywhere to view this page clearly
+            </p>
+        </div>
+    </div>
+
+    <div id="stage2" class="hidden fixed inset-0 z-40 flex flex-col items-center justify-center sky-bg transition-all duration-1000">
+        <div class="absolute inset-0 bg-black/15"></div>
+        
+        <div class="relative z-20 text-center px-4 flex flex-col items-center">
+            <div class="w-32 h-32 mb-4 drop-shadow-[0_0_15px_rgba(255,255,255,0.4)] animate-pulse">
+                <img src="cake-removebg-preview.png" alt="Birthday Cake" class="w-full h-full object-contain">
+            </div>
+            
+            <h1 class="text-5xl md:text-7xl text-emerald-900 always-give-font font-bold drop-shadow-md">Birthday Wish</h1>
+            <p class="text-2xl md:text-3xl tracking-wide text-emerald-950 font-bold always-give-sub mt-2">பிறந்தநாள் வாழ்த்து மடல்துறை</p>
+            
+            <button onclick="goToStage3()" class="mt-12 w-12 h-12 rounded-full bg-emerald-800 hover:bg-emerald-900 flex items-center justify-center text-white text-xl animate-bounce transition-transform transform hover:scale-110 shadow-lg">
+                <i class="fa-solid fa-arrow-down"></i>
+            </button>
+            <span class="text-xs uppercase tracking-widest text-emerald-950 font-bold mt-2">Next Page</span>
+        </div>
+    </div>
+
+    <div id="stage3" class="hidden fixed inset-0 z-30 flex flex-col items-center justify-center bg-cover bg-center transition-all duration-1000" style="background-image: url('tajmahal.jpg');">
+        <div class="absolute inset-0 bg-black/20"></div>
+        
+        <div class="relative z-10 text-center px-4 flex flex-col items-center">
+            <p class="text-3xl md:text-5xl always-give-font text-white drop-shadow-xl mb-4 font-bold">A Beautiful Journey Begins</p>
+            <p class="text-lg md:text-xl text-yellow-300 font-light max-w-sm tracking-wide">Welcome to the celebration of a wonderful person.</p>
+            
+            <button onclick="revealMainContent()" class="mt-12 w-12 h-12 rounded-full bg-emerald-700 hover:bg-emerald-800 flex items-center justify-center text-white text-xl animate-bounce transition-transform transform hover:scale-110 shadow-lg">
+                <i class="fa-solid fa-arrow-down"></i>
+            </button>
+            <span class="text-xs uppercase tracking-widest text-white font-bold mt-2">Scroll To Content</span>
+        </div>
+    </div>
+
+    <div id="sticky-timer" class="hidden fixed top-0 left-0 right-0 z-40 bg-black/80 backdrop-blur-md border-b border-white/10 py-2 shadow-lg">
+        <div class="max-w-md mx-auto grid grid-cols-4 gap-2 text-center px-4">
+            <div><span id="days" class="block text-xl font-bold text-pink-500 neon-glow-pink">00</span><span class="text-[10px] uppercase tracking-wider text-gray-400">Days</span></div>
+            <div><span id="hours" class="block text-xl font-bold text-pink-500 neon-glow-pink">00</span><span class="text-[10px] uppercase tracking-wider text-gray-400">Hours</span></div>
+            <div><span id="mins" class="block text-xl font-bold text-pink-500 neon-glow-pink">00</span><span class="text-[10px] uppercase tracking-wider text-gray-400">Mins</span></div>
+            <div><span id="secs" class="block text-xl font-bold text-pink-500 neon-glow-pink">00</span><span class="text-[10px] uppercase tracking-wider text-gray-400">Secs</span></div>
+        </div>
+    </div>
+
+    <div id="main-content" class="hidden min-h-screen pt-20 pb-24 px-4 bg-gradient-to-b from-[#11001c] via-[#22003c] to-[#000000]">
+        <div class="max-w-md mx-auto flex flex-col items-center text-center">
+            
+            <h2 class="text-4xl text-pink-500 font-light tracking-wide mb-6 always-give-font neon-glow-pink">Advance Happiii Birthday</h2>
+
+            <div class="relative w-72 h-96 rounded-2xl overflow-hidden shadow-[0_0_30px_rgba(244,63,94,0.4)] border-2 border-pink-500/50 mb-4">
+                <div id="carousel-scroll" class="scroll-container h-full w-full">
+                    <div class="scroll-item"><img src="b'girl.jpeg" alt="Clone Last" class="w-full h-full object-cover"></div>
+                    
+                    <div class="scroll-item"><img src="girl.jpeg" alt="Slide 1" class="w-full h-full object-cover"></div>
+                    <div class="scroll-item"><img src="raagav.jpeg" alt="Slide 2" class="w-full h-full object-cover"></div>
+                    <div class="scroll-item"><img src="birth.jpeg" alt="Slide 3" class="w-full h-full object-cover"></div>
+                    <div class="scroll-item"><img src="b'girl.jpeg" alt="Slide 4" class="w-full h-full object-cover"></div>
+                    
+                    <div class="scroll-item"><img src="girl.jpeg" alt="Clone First" class="w-full h-full object-cover"></div>
+                </div>
+                
+                <div class="absolute inset-0 bg-gradient-to-t from-black via-black/10 to-transparent flex flex-col justify-end p-6 text-left pointer-events-none z-10">
+                    <h3 class="text-3xl text-yellow-400 premium-name-font font-bold neon-glow-gold">A V RAGASHREE</h3>
+                    <p class="text-xs tracking-widest uppercase text-gray-300 mt-1">July 2, 2026 ✨</p>
+                </div>
+            </div>
+            
+            <div class="flex gap-2 justify-center items-center mb-6">
+                <div class="dot active"></div>
+                <div class="dot"></div>
+                <div class="dot"></div>
+                <div class="dot"></div>
+            </div>
+
+            <div class="w-16 h-16 rounded-full border border-pink-500/40 flex items-center justify-center mb-10 shadow-inner">
+                <span class="text-2xl text-pink-400 premium-name-font font-bold neon-glow-pink">R</span>
+            </div>
+
+            <div class="text-pink-500/60 animate-bounce mb-10 text-lg">
+                <i class="fa-solid fa-chevron-down"></i>
+            </div>
+
+            <div class="w-full pt-6 mb-12">
+                <h1 class="text-4xl md:text-5xl text-pink-500 font-bold premium-name-font neon-glow-pink mb-2">A V RAGASHREE</h1>
+                <p class="text-sm uppercase tracking-widest text-gray-400 mb-8 font-semibold premium-subname-font">July 2, 2026</p>
+
+                <div class="space-y-4 w-full px-2">
+                    <div class="bg-white/5 backdrop-blur-md rounded-xl p-5 border border-white/10 shadow-lg">
+                        <span class="text-xs font-semibold uppercase text-yellow-400 tracking-wider block mb-1">மகிழ்ச்சித் திருநாள் • The Big Day</span>
+                        <h4 class="text-lg font-medium text-white">Thursday, 2nd July 2026</h4>
+                        <p class="text-xs text-gray-400 mt-1">00:00 AM Onwards</p>
+                    </div>
+
+                    <div class="bg-white/5 backdrop-blur-md rounded-xl p-6 border border-white/10 shadow-lg">
+                        <span class="text-xs font-semibold uppercase text-pink-400 tracking-wider block mb-2">Happii B'day Girl ❤️✨</span>
+                        <p class="text-base text-gray-100 italic leading-relaxed font-sans px-1">
+                            "Happy Birthday, beautiful!<br>
+                            May your day be as bright and wonderful as your smile,<br>
+                            Filled with laughter, love, and every joy in style.<br>
+                            Here's to a year that brings your dreams to life — celebrate you!" 🎉✨
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="w-full px-2 mb-6">
+                <a href="https://wa.me/?text=ஹே!%20பிறந்தநாள்%20வெப்சைட்%20அப்படியே%20பிரீமியமா%20இருக்கு%20ராகஸ்ரீ!%20மிக்க%20நன்றி!%20🥳" target="_blank" class="w-full inline-flex items-center justify-center gap-3 px-8 py-3 bg-gradient-to-r from-emerald-600 to-teal-600 hover:from-emerald-500 hover:to-teal-500 text-white rounded-full font-semibold shadow-lg transition-all transform hover:-translate-y-0.5">
+                    <i class="fa-brands fa-whatsapp text-xl"></i> Reply on WhatsApp
+                </a>
+            </div>
+
+            <div class="w-full px-2 mb-16 pt-4 border-t border-white/5">
+                <a href="https://www.instagram.com/_.kathiruuuh._" target="_blank" class="inline-flex items-center gap-2 text-xs uppercase tracking-widest text-gray-400 hover:text-pink-400 transition-colors bg-white/5 px-4 py-2 rounded-full border border-white/10 shadow-md">
+                    <span>Designed with ❤️ by</span>
+                    <span class="font-bold text-white flex items-center gap-1">
+                        <i class="fa-brands fa-instagram text-pink-500 text-sm"></i> @_.kathiruuuh._
+                    </span>
+                </a>
+            </div>
+
+        </div>
+    </div>
+
+    <button id="mute-btn" onclick="toggleAudio()" class="hidden fixed bottom-4 right-4 z-50 w-10 h-10 rounded-full bg-black/60 backdrop-blur-md border border-white/20 items-center justify-center text-gray-300 hover:text-white transition-all transform scale-110">
+        <i id="mute-icon" class="fa-solid fa-volume-high"></i>
+    </button>
+
+    <script>
+        const music = document.getElementById('bg-music');
+        const muteIcon = document.getElementById('mute-icon');
+        const carousel = document.getElementById('carousel-scroll');
+
+        function goToStage2() {
+            music.play().catch(err => console.log("Audio track enabled.", err));
+            document.getElementById('mute-btn').classList.remove('hidden');
+            document.getElementById('mute-btn').classList.add('flex');
+
+            const s1 = document.getElementById('stage1');
+            s1.classList.add('opacity-0');
+            setTimeout(() => {
+                s1.remove();
+                const s2 = document.getElementById('stage2');
+                s2.classList.remove('hidden');
+                s2.classList.add('opacity-100');
+            }, 1000);
+        }
+
+        function goToStage3() {
+            const s2 = document.getElementById('stage2');
+            s2.classList.add('opacity-0');
+            setTimeout(() => {
+                s2.remove();
+                const s3 = document.getElementById('stage3');
+                s3.classList.remove('hidden');
+                s3.classList.add('opacity-100');
+            }, 1000);
+        }
+
+        function revealMainContent() {
+            const s3 = document.getElementById('stage3');
+            s3.classList.add('opacity-0');
+            setTimeout(() => {
+                s3.remove();
+                document.getElementById('sticky-timer').classList.remove('hidden');
+                const main = document.getElementById('main-content');
+                main.classList.remove('hidden');
+                main.classList.add('opacity-100');
+                
+                const width = carousel.offsetWidth;
+                carousel.scrollLeft = width;
+                
+                carousel.addEventListener('scroll', handleInfiniteScroll);
+                startConfettiStorm();
+            }, 1000);
+        }
+
+        function handleInfiniteScroll() {
+            const width = carousel.offsetWidth;
+            const totalItems = document.querySelectorAll('.scroll-item').length;
+            
+            if (carousel.scrollLeft <= 2) {
+                carousel.style.scrollBehavior = 'auto';
+                carousel.scrollLeft = width * (totalItems - 2);
+                carousel.style.scrollBehavior = 'smooth';
+            } 
+            else if (Math.ceil(carousel.scrollLeft) >= (width * (totalItems - 1)) - 5) {
+                carousel.style.scrollBehavior = 'auto';
+                carousel.scrollLeft = width;
+                carousel.style.scrollBehavior = 'smooth';
+            }
+            
+            updateDots();
+        }
+
+        function updateDots() {
+            const dots = document.querySelectorAll('.dot');
+            const width = carousel.offsetWidth;
+            
+            let activeIndex = Math.round(carousel.scrollLeft / width) - 1;
+            
+            if (activeIndex < 0) activeIndex = dots.length - 1;
+            if (activeIndex >= dots.length) activeIndex = 0;
+            
+            dots.forEach((dot, index) => {
+                if (index === activeIndex) {
+                    dot.classList.add('active');
+                } else {
+                    dot.classList.remove('active');
+                }
+            });
+        }
+
+        function toggleAudio() {
+            if (music.paused) {
+                music.play();
+                muteIcon.className = "fa-solid fa-volume-high";
+            } else {
+                music.pause();
+                muteIcon.className = "fa-solid fa-volume-xmark";
+            }
+        }
+
+        const targetDate = new Date("July 2, 2026 00:00:00").getTime();
+
+        setInterval(function() {
+            const now = new Date().getTime();
+            const difference = targetDate - now;
+
+            if (difference < 0) {
+                document.getElementById("days").innerText = "00";
+                document.getElementById("hours").innerText = "00";
+                document.getElementById("mins").innerText = "00";
+                document.getElementById("secs").innerText = "00";
+                return;
+            }
+
+            const d = Math.floor(difference / (1000 * 60 * 60 * 24));
+            const h = Math.floor((difference % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+            const m = Math.floor((difference % (1000 * 60 * 60)) / (1000 * 60));
+            const s = Math.floor((difference % (1000 * 60)) / 1000);
+
+            document.getElementById("days").innerText = d < 10 ? "0" + d : d;
+            document.getElementById("hours").innerText = h < 10 ? "0" + h : h;
+            document.getElementById("mins").innerText = m < 10 ? "0" + m : m;
+            document.getElementById("secs").innerText = s < 10 ? "0" + s : s;
+        }, 1000);
+
+        function startConfettiStorm() {
+            setInterval(() => {
+                const element = document.createElement('div');
+                element.innerText = ['🎈', '✨', '🎉', '🎂', '❤️', '🌟'][Math.floor(Math.random() * 6)];
+                element.style.position = 'fixed';
+                element.style.left = Math.random() * 100 + 'vw';
+                element.style.top = '-5vh';
+                element.style.fontSize = Math.random() * 20 + 15 + 'px';
+                element.style.transform = `rotate(${Math.random() * 360}deg)`;
+                element.style.pointerEvents = 'none';
+                element.style.zIndex = '35';
+                element.style.transition = 'transform 5s linear, top 5s linear, opacity 5s ease-out';
+                
+                document.body.appendChild(element);
+
+                setTimeout(() => {
+                    element.style.top = '105vh';
+                    element.style.transform = `rotate(${Math.random() * 720}deg) translateX(${Math.random() * 60 - 30}px)`;
+                }, 50);
+
+                setTimeout(() => { element.remove(); }, 5000);
+            }, 250);
+        }
+    </script>
+</body>
+</html>
